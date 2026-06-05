@@ -1,0 +1,15 @@
+[package]
+name = "journal-tui"
+version = "0.1.0"
+edition = "2021"
+description = "PsychonautWiki Journal - Terminal UI"
+
+[dependencies]
+ratatui = "0.29"
+crossterm = "0.28"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
+unicode-width = "0.2"
+fuzzy-matcher = "0.3"
+chrono = "0.4"
